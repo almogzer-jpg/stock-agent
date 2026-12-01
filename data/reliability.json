@@ -1,5 +1,5 @@
 {
-  "generated": "28/11/2026 06:12",
+  "generated": "01/12/2026 13:10",
   "primary_source": "Yahoo Finance (yfinance)",
   "stale_after_days": 3,
   "artifacts": {
@@ -42,16 +42,36 @@
   "missing_artifacts": [],
   "data_completeness": 100.0,
   "crosscheck": {
-    "status": "ok",
+    "status": "disagreement",
     "secondary_source": "ECB (מט\"ח) + Stooq (מדדים, מיטב-מאמץ)",
     "tolerance_pct": 1.0,
     "fetched": 2,
     "compared": 2,
     "checks": [
       {
+        "symbol": "ILS=X",
+        "name": "דולר/שקל",
+        "yahoo": 3.254,
+        "stooq": 3.3109,
+        "stooq_date": "2026-11-30",
+        "secondary": "ECB",
+        "diff_pct": -1.72,
+        "agree": false
+      },
+      {
+        "symbol": "EURUSD=X",
+        "name": "אירו/דולר",
+        "yahoo": 1.092,
+        "stooq": 1.0894,
+        "stooq_date": "2026-11-30",
+        "secondary": "ECB",
+        "diff_pct": 0.24,
+        "agree": true
+      },
+      {
         "symbol": "^DJI",
         "name": "Dow Jones",
-        "yahoo": 50774.9,
+        "yahoo": 50823.73,
         "stooq": null,
         "stooq_date": null,
         "secondary": null,
@@ -61,38 +81,18 @@
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "yahoo": 7297.49,
+        "yahoo": 7344.73,
         "stooq": null,
         "stooq_date": null,
         "secondary": null,
         "diff_pct": null,
         "agree": null
-      },
-      {
-        "symbol": "ILS=X",
-        "name": "דולר/שקל",
-        "yahoo": 3.312,
-        "stooq": 3.3094,
-        "stooq_date": "2026-11-27",
-        "secondary": "ECB",
-        "diff_pct": 0.08,
-        "agree": true
-      },
-      {
-        "symbol": "EURUSD=X",
-        "name": "אירו/דולר",
-        "yahoo": 1.097,
-        "stooq": 1.0957,
-        "stooq_date": "2026-11-27",
-        "secondary": "ECB",
-        "diff_pct": 0.12,
-        "agree": true
       }
     ]
   },
   "reliability": {
-    "score": 92,
-    "label": "גבוהה"
+    "score": 74,
+    "label": "נמוכה — מקורות סותרים"
   },
   "limitations": [
     "מקור ראשי יחיד (Yahoo) — ציון אמינות מוגבל ל-85 ללא אימות-צולב מוצלח",

@@ -1,8 +1,8 @@
 {
- "as_of": "23/11/2026",
- "log_days": 2,
+ "as_of": "01/12/2026",
+ "log_days": 7,
  "first_day": "30/10/2026",
- "last_day": "20/11/2026",
+ "last_day": "30/11/2026",
  "matured": {
   "21": 0,
   "63": 0
@@ -11,35 +11,37 @@
  "results": "no matured decisions yet",
  "stability": {
   "live": {
-   "day_pairs": 1,
-   "compared": 29,
-   "change_rate_%": 27.6,
-   "buy_avoid_flips": 2,
-   "avg_buy_run_days": 1.2,
+   "day_pairs": 6,
+   "compared": 228,
+   "change_rate_%": 14.0,
+   "buy_avoid_flips": 3,
+   "avg_buy_run_days": 1.8,
    "transitions": {
-    "wait->wait": 6,
-    "avoid->avoid": 6,
-    "avoid->wait": 2,
-    "buy->wait": 1,
-    "buy->buy": 9,
-    "wait->avoid": 3,
-    "buy->avoid": 2
+    "wait->wait": 42,
+    "avoid->avoid": 50,
+    "avoid->wait": 8,
+    "buy->wait": 5,
+    "buy->buy": 104,
+    "wait->avoid": 6,
+    "buy->avoid": 2,
+    "wait->buy": 10,
+    "avoid->buy": 1
    }
   },
   "new": {
-   "day_pairs": 1,
-   "compared": 216,
-   "change_rate_%": 15.7,
+   "day_pairs": 6,
+   "compared": 2472,
+   "change_rate_%": 5.2,
    "buy_avoid_flips": 0,
-   "avg_buy_run_days": 1.4,
+   "avg_buy_run_days": 3.7,
    "transitions": {
-    "wait->wait": 123,
-    "wait->buy": 4,
-    "wait->avoid": 15,
-    "buy->buy": 13,
-    "avoid->avoid": 46,
-    "avoid->wait": 9,
-    "buy->wait": 6
+    "wait->wait": 1550,
+    "wait->buy": 41,
+    "wait->avoid": 27,
+    "buy->buy": 235,
+    "avoid->avoid": 559,
+    "avoid->wait": 38,
+    "buy->wait": 22
    }
   }
  },
@@ -61,10 +63,55 @@
    "avg_reliability": 58.0,
    "with_quality_%": 65.2,
    "avg_profile_age_days": 14.0
+  },
+  {
+   "day": "23/11/2026",
+   "stocks": 500,
+   "new_nodata_%": 12.8,
+   "live_nodata_%": 88.6,
+   "avg_reliability": 74.0,
+   "with_quality_%": 87.2,
+   "avg_profile_age_days": 11.2
+  },
+  {
+   "day": "24/11/2026",
+   "stocks": 500,
+   "new_nodata_%": 0.6,
+   "live_nodata_%": 88.6,
+   "avg_reliability": 83.8,
+   "with_quality_%": 99.4,
+   "avg_profile_age_days": 8.5
+  },
+  {
+   "day": "25/11/2026",
+   "stocks": 500,
+   "new_nodata_%": 0.4,
+   "live_nodata_%": 88.6,
+   "avg_reliability": 86.0,
+   "with_quality_%": 99.6,
+   "avg_profile_age_days": 4.2
+  },
+  {
+   "day": "27/11/2026",
+   "stocks": 500,
+   "new_nodata_%": 0.2,
+   "live_nodata_%": 88.6,
+   "avg_reliability": 87.2,
+   "with_quality_%": 99.8,
+   "avg_profile_age_days": 3.1
+  },
+  {
+   "day": "30/11/2026",
+   "stocks": 500,
+   "new_nodata_%": 0.2,
+   "live_nodata_%": 88.6,
+   "avg_reliability": 87.2,
+   "with_quality_%": 99.8,
+   "avg_profile_age_days": 4.3
   }
  ],
  "headline": [
-  "יומן הצל: 2 ימי החלטה.",
+  "יומן הצל: 7 ימי החלטה.",
   "עדיין אין החלטות שהבשילו ל-21 ימי מסחר. אין מה להסיק בשלב זה."
  ]
 }
