@@ -1,10 +1,10 @@
 {
   "scanned": 20,
-  "signals": 4,
+  "signals": 0,
   "data_completeness": 100.0,
   "failed_pulls": 0,
-  "avg_confidence": 62.6,
-  "avg_trust": 58.4,
+  "avg_confidence": 58.8,
+  "avg_trust": 59.7,
   "sector_distribution": {
     "Technology": 7,
     "Financial Services": 3,
@@ -13,5 +13,5 @@
     "Healthcare": 2,
     "Consumer Defensive": 2
   },
-  "date": "01/12/2026"
+  "date": "02/12/2026"
 }
