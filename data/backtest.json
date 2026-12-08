@@ -135,14 +135,14 @@
   "LLY": {
     "occurrences": 6,
     "win_rate": 50.0,
-    "avg_return": 0.76,
+    "avg_return": 0.82,
     "median_return": -0.1,
     "max_drawdown": -7.79,
-    "benchmark_rel": 0.98,
-    "avg_holding": 13,
+    "benchmark_rel": 1.21,
+    "avg_holding": 13.2,
     "is_win_rate": 25.0,
     "oos_win_rate": 100.0,
-    "oos_avg_return": 8.08,
+    "oos_avg_return": 8.24,
     "confidence": "בינוני"
   },
   "JPM": {
@@ -174,14 +174,14 @@
   "MA": {
     "occurrences": 3,
     "win_rate": 66.7,
-    "avg_return": -0.49,
-    "median_return": 0.65,
+    "avg_return": -0.17,
+    "median_return": 1.62,
     "max_drawdown": -4.62,
-    "benchmark_rel": -2.22,
-    "avg_holding": 13,
+    "benchmark_rel": -1.56,
+    "avg_holding": 13.3,
     "is_win_rate": 50.0,
     "oos_win_rate": 100.0,
-    "oos_avg_return": 0.65,
+    "oos_avg_return": 1.62,
     "confidence": "נמוך"
   },
   "UNH": {
