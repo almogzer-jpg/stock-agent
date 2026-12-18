@@ -1,10 +1,10 @@
 {
   "scanned": 20,
-  "signals": 1,
+  "signals": 0,
   "data_completeness": 100.0,
   "failed_pulls": 0,
-  "avg_confidence": 53.0,
-  "avg_trust": 57.2,
+  "avg_confidence": 53.5,
+  "avg_trust": 56.6,
   "sector_distribution": {
     "Technology": 7,
     "Communication Services": 3,
