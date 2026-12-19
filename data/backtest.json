@@ -174,14 +174,14 @@
   "MA": {
     "occurrences": 2,
     "win_rate": 50.0,
-    "avg_return": -0.11,
-    "median_return": -0.11,
+    "avg_return": 0.57,
+    "median_return": 0.57,
     "max_drawdown": -3.6,
-    "benchmark_rel": -1.07,
-    "avg_holding": 16.5,
+    "benchmark_rel": -1.11,
+    "avg_holding": 17,
     "is_win_rate": 100.0,
     "oos_win_rate": 0.0,
-    "oos_avg_return": -2.71,
+    "oos_avg_return": -1.35,
     "confidence": "נמוך"
   },
   "UNH": {
@@ -212,16 +212,16 @@
   },
   "PG": {
     "occurrences": 5,
-    "win_rate": 40.0,
-    "avg_return": 1.99,
-    "median_return": -0.51,
+    "win_rate": 60.0,
+    "avg_return": 2.26,
+    "median_return": 0.87,
     "max_drawdown": -2.86,
-    "benchmark_rel": 2.33,
-    "avg_holding": 11.6,
+    "benchmark_rel": 2.31,
+    "avg_holding": 11.8,
     "is_win_rate": 33.3,
-    "oos_win_rate": 50.0,
-    "oos_avg_return": 2.37,
-    "confidence": "נמוך"
+    "oos_win_rate": 100.0,
+    "oos_avg_return": 3.06,
+    "confidence": "בינוני"
   },
   "CRM": {
     "occurrences": 0,
