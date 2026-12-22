@@ -1,8 +1,8 @@
 {
- "as_of": "15/12/2026",
- "log_days": 16,
+ "as_of": "22/12/2026",
+ "log_days": 20,
  "first_day": "30/10/2026",
- "last_day": "15/12/2026",
+ "last_day": "21/12/2026",
  "matured": {
   "21": 497,
   "63": 0
@@ -761,37 +761,37 @@
  },
  "stability": {
   "live": {
-   "day_pairs": 15,
-   "compared": 564,
-   "change_rate_%": 13.1,
-   "buy_avoid_flips": 3,
+   "day_pairs": 19,
+   "compared": 715,
+   "change_rate_%": 17.5,
+   "buy_avoid_flips": 4,
    "avg_buy_run_days": 1.9,
    "transitions": {
-    "wait->wait": 129,
-    "avoid->avoid": 127,
-    "avoid->wait": 10,
-    "buy->wait": 30,
-    "buy->buy": 234,
-    "wait->avoid": 13,
+    "wait->wait": 184,
+    "avoid->avoid": 144,
+    "avoid->wait": 12,
+    "buy->wait": 53,
+    "buy->buy": 262,
+    "wait->avoid": 17,
     "buy->avoid": 2,
-    "wait->buy": 18,
-    "avoid->buy": 1
+    "wait->buy": 39,
+    "avoid->buy": 2
    }
   },
   "new": {
-   "day_pairs": 15,
-   "compared": 6958,
-   "change_rate_%": 4.9,
+   "day_pairs": 19,
+   "compared": 8916,
+   "change_rate_%": 4.6,
    "buy_avoid_flips": 0,
-   "avg_buy_run_days": 6.3,
+   "avg_buy_run_days": 6.6,
    "transitions": {
-    "wait->wait": 4372,
-    "wait->buy": 80,
-    "wait->avoid": 99,
-    "buy->buy": 666,
-    "avoid->avoid": 1581,
-    "avoid->wait": 71,
-    "buy->wait": 89
+    "wait->wait": 5557,
+    "wait->buy": 104,
+    "wait->avoid": 109,
+    "buy->buy": 833,
+    "avoid->avoid": 2117,
+    "avoid->wait": 98,
+    "buy->wait": 98
    }
   }
  },
@@ -939,10 +939,46 @@
    "avg_reliability": 82.6,
    "with_quality_%": 99.8,
    "avg_profile_age_days": 3.6
+  },
+  {
+   "day": "16/12/2026",
+   "stocks": 481,
+   "new_nodata_%": 0.2,
+   "live_nodata_%": 91.7,
+   "avg_reliability": 84.0,
+   "with_quality_%": 99.8,
+   "avg_profile_age_days": 2.2
+  },
+  {
+   "day": "17/12/2026",
+   "stocks": 500,
+   "new_nodata_%": 0.2,
+   "live_nodata_%": 88.2,
+   "avg_reliability": 85.0,
+   "with_quality_%": 99.8,
+   "avg_profile_age_days": 1.7
+  },
+  {
+   "day": "18/12/2026",
+   "stocks": 500,
+   "new_nodata_%": 0.2,
+   "live_nodata_%": 88.4,
+   "avg_reliability": 85.0,
+   "with_quality_%": 99.8,
+   "avg_profile_age_days": 1.7
+  },
+  {
+   "day": "21/12/2026",
+   "stocks": 500,
+   "new_nodata_%": 0.2,
+   "live_nodata_%": 88.2,
+   "avg_reliability": 85.0,
+   "with_quality_%": 99.8,
+   "avg_profile_age_days": 4.7
   }
  ],
  "headline": [
-  "יומן הצל: 16 ימי החלטה.",
+  "יומן הצל: 20 ימי החלטה.",
   "קניות המנוע החדש: -0.09% מול הממוצע, ירידה ממוצעת בתוך התקופה -6.5%, על פני 1 ימים (אין עדיין מספיק ימים למסקנה).",
   "קניות המנוע החי: -1.30% מול הממוצע, ירידה ממוצעת בתוך התקופה -6.0%, על פני 1 ימים (אין עדיין מספיק ימים למסקנה)."
  ]
