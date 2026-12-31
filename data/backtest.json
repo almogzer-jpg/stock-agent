@@ -54,14 +54,14 @@
   "AMZN": {
     "occurrences": 5,
     "win_rate": 40.0,
-    "avg_return": 1.2,
+    "avg_return": 1.03,
     "median_return": -1.9,
     "max_drawdown": -7.22,
-    "benchmark_rel": 0.94,
-    "avg_holding": 12.2,
+    "benchmark_rel": 0.95,
+    "avg_holding": 12.4,
     "is_win_rate": 33.3,
     "oos_win_rate": 50.0,
-    "oos_avg_return": -1.79,
+    "oos_avg_return": -2.2,
     "confidence": "נמוך"
   },
   "META": {
@@ -161,14 +161,14 @@
   "V": {
     "occurrences": 5,
     "win_rate": 80.0,
-    "avg_return": 3.25,
-    "median_return": 4.36,
+    "avg_return": 3.08,
+    "median_return": 3.48,
     "max_drawdown": -4.8,
-    "benchmark_rel": 2.21,
-    "avg_holding": 17.2,
+    "benchmark_rel": 2.2,
+    "avg_holding": 17.4,
     "is_win_rate": 66.7,
     "oos_win_rate": 100.0,
-    "oos_avg_return": 3.27,
+    "oos_avg_return": 2.83,
     "confidence": "בינוני"
   },
   "MA": {
@@ -213,14 +213,14 @@
   "PG": {
     "occurrences": 5,
     "win_rate": 60.0,
-    "avg_return": 2.38,
-    "median_return": 1.46,
+    "avg_return": 2.21,
+    "median_return": 0.62,
     "max_drawdown": -2.86,
-    "benchmark_rel": 2.16,
-    "avg_holding": 13,
+    "benchmark_rel": 2.17,
+    "avg_holding": 13.2,
     "is_win_rate": 33.3,
     "oos_win_rate": 100.0,
-    "oos_avg_return": 3.36,
+    "oos_avg_return": 2.94,
     "confidence": "בינוני"
   },
   "CRM": {

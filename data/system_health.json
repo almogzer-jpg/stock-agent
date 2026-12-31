@@ -3,15 +3,15 @@
   "signals": 0,
   "data_completeness": 100.0,
   "failed_pulls": 0,
-  "avg_confidence": 59.8,
-  "avg_trust": 59.8,
+  "avg_confidence": 58.0,
+  "avg_trust": 59.2,
   "sector_distribution": {
     "Technology": 7,
-    "Communication Services": 3,
     "Financial Services": 3,
+    "Communication Services": 3,
     "Consumer Cyclical": 3,
-    "Consumer Defensive": 2,
-    "Healthcare": 2
+    "Healthcare": 2,
+    "Consumer Defensive": 2
   },
-  "date": "30/12/2026"
+  "date": "31/12/2026"
 }

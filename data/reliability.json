@@ -1,5 +1,5 @@
 {
-  "generated": "30/12/2026 04:59",
+  "generated": "31/12/2026 05:01",
   "primary_source": "Yahoo Finance (yfinance)",
   "stale_after_days": 3,
   "artifacts": {
@@ -51,17 +51,27 @@
       {
         "symbol": "EURUSD=X",
         "name": "אירו/דולר",
-        "yahoo": 1.063,
-        "stooq": 1.0662,
-        "stooq_date": "2026-12-29",
+        "yahoo": 1.06,
+        "stooq": 1.0597,
+        "stooq_date": "2026-12-30",
         "secondary": "ECB",
-        "diff_pct": -0.3,
+        "diff_pct": 0.03,
+        "agree": true
+      },
+      {
+        "symbol": "ILS=X",
+        "name": "דולר/שקל",
+        "yahoo": 3.33,
+        "stooq": 3.3227,
+        "stooq_date": "2026-12-30",
+        "secondary": "ECB",
+        "diff_pct": 0.22,
         "agree": true
       },
       {
         "symbol": "^DJI",
         "name": "Dow Jones",
-        "yahoo": 50455.94,
+        "yahoo": 49962.51,
         "stooq": null,
         "stooq_date": null,
         "secondary": null,
@@ -71,22 +81,12 @@
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "yahoo": 7393.4,
+        "yahoo": 7331.44,
         "stooq": null,
         "stooq_date": null,
         "secondary": null,
         "diff_pct": null,
         "agree": null
-      },
-      {
-        "symbol": "ILS=X",
-        "name": "דולר/שקל",
-        "yahoo": 3.313,
-        "stooq": 3.3195,
-        "stooq_date": "2026-12-29",
-        "secondary": "ECB",
-        "diff_pct": -0.2,
-        "agree": true
       }
     ]
   },
